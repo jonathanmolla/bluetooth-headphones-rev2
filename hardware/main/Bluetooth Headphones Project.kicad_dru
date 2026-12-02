@@ -1,0 +1,4 @@
+(version 1)
+(rule "Radio BGA breakout spacing"
+  (condition "A.insideArea('Radio BGA breakout') && B.insideArea('Radio BGA breakout')")
+  (constraint clearance (min 0.10mm)))

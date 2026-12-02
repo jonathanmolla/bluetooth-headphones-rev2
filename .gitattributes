@@ -1,0 +1,5 @@
+# Preserve line endings in this imported CAD and documentation snapshot.
+# This keeps a fresh clone clean on Windows, macOS and Linux.
+* -text
+*.step binary
+*.png binary
