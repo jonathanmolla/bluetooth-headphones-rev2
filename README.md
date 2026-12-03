@@ -45,14 +45,14 @@ The board is laid out left to right, from the user controls and low-speed parts 
 
 ```mermaid
 flowchart LR
-    PHONE([Phone]) -. 2.4 GHz Bluetooth .-> ANT[Printed antenna<br/>ANT1]
+    PHONE([Phone]) -. "2.4 GHz Bluetooth" .-> ANT[Printed antenna<br/>ANT1]
     ANT --> MATCH[Match network<br/>R12 · C44 · C45]
     MATCH --> BT[IS2083 Bluetooth SoC<br/>decodes audio]
-    BT -- left / right analog audio --> AMP[TPA6130A2<br/>headphone amp]
+    BT -- "left and right analog audio" --> AMP[TPA6130A2<br/>headphone amp]
     AMP --> SPK([Left and right drivers])
     BTN[Buttons] --> MCU[STM32U031<br/>controller]
-    MCU <-- UART commands --> BT
-    MCU -- I²C volume --> AMP
+    MCU <-- "UART commands" --> BT
+    MCU -- "I²C volume" --> AMP
     PWR[Charging and power PCB<br/>battery · USB-C · 3.0 V] ==> BT & AMP & MCU
 ```
 
