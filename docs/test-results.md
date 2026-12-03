@@ -32,6 +32,8 @@ The radio could read a signal as weak as **−85 dBm** with no more than one bit
 
 With the board, battery and driver installed in the earcup, **less than 10 % of the RF power reflected** back across the Bluetooth band.
 
+![RF path and test connections](images/rf-test-setup.svg)
+
 - The radio was isolated (R12 removed), and a calibrated VNA swept the printed inverted-F antenna ANT1 and its matching network from R12 pad 2 (`ANT_FEED`) across 2.402–2.480 GHz.
 - The sweep was saved, and the worst point stayed below −10 dB S11. A return loss of 10 dB corresponds to 10 % reflected power.
 
